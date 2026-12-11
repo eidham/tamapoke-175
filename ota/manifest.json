@@ -1,9 +1,8 @@
 {
   "board": "175",
-  "version": "5.6.0-175",
-  "build": 56000,
-  "url": "",
-  "sha256": "",
-  "size": 0,
-  "notes": "OTA manifest placeholder; v6.0.0 coming."
+  "version": "6.0.0-175",
+  "build": 60000,
+  "url": "https://github.com/eidham/tamapoke-175/releases/download/v6.0.0-175/tamapoke-175-v6.0.0-app.bin",
+  "sha256": "cb12b5d6e2b5c2ce71b4350e46000b3cdbfebc5e1dee7ff0ef66fc49f4951609",
+  "size": 2539392
 }
