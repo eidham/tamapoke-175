@@ -1,8 +1,8 @@
 {
   "board": "175",
-  "version": "6.0.0-175",
-  "build": 60000,
-  "url": "https://github.com/eidham/tamapoke-175/releases/download/v6.0.0-175/tamapoke-175-v6.0.0-app.bin",
-  "sha256": "cb12b5d6e2b5c2ce71b4350e46000b3cdbfebc5e1dee7ff0ef66fc49f4951609",
-  "size": 2539392
+  "version": "6.0.1-175",
+  "build": 60100,
+  "url": "https://github.com/eidham/tamapoke-175/releases/download/v6.0.1-175/tamapoke-175-v6.0.1-app.bin",
+  "sha256": "23cc2cedc7a6d8fe68cb46f16b7208eab0fb3fe47078eb0c2e10f3be9f0aa614",
+  "size": 2542816
 }
