@@ -1,0 +1,12 @@
+{
+  "schema": 2,
+  "repository": "eidham/tamapoke-175",
+  "maxReleases": 8,
+  "current": {
+    "name": "TamaPoke 175",
+    "channel": "Current",
+    "manifest": "manifest.json",
+    "description": "Ham's plain 1.75 Standard build, hosted on this site.",
+    "notes": "See release notes below."
+  }
+}
